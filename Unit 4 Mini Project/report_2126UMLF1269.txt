@@ -1,0 +1,4 @@
+SANJIVANI UNIVERSITY - OOP ACADEMIC REPORT
+PRN: 2126UMLF1269 | Name: KUCHANPALLY MANVITHA REDDY | Dept: AIML | Place: HYDERABAD | DOB: 2009-02-19
+Average Marks: 95.0 | Grade: A+ | Average Attendance: 98.0%
+  - CS109 - PYTHON (4 cr): Marks=95.0/100, Attendance=98.0%
